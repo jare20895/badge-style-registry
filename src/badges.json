@@ -1,0 +1,54 @@
+[
+  {
+    "id": "fedramp-ready",
+    "label": "FedRAMP Ready",
+    "category": "compliance",
+    "status": "approved",
+    "tone": "assurance",
+    "foreground": "#123B2A",
+    "background": "#DFF4E7",
+    "border": "#84C7A1",
+    "usage": "Use for offerings with a verified FedRAMP Ready authorization milestone.",
+    "do": ["Pair with current authorization date", "Use on product and procurement pages"],
+    "dont": ["Use for in-progress assessments", "Pair with unrelated security claims"]
+  },
+  {
+    "id": "new-feature",
+    "label": "New",
+    "category": "feature",
+    "status": "approved",
+    "tone": "launch",
+    "foreground": "#243A75",
+    "background": "#E5ECFF",
+    "border": "#9AAFEF",
+    "usage": "Use for newly released product capabilities for no more than one quarter.",
+    "do": ["Place near feature names", "Remove after the launch window"],
+    "dont": ["Use on evergreen content", "Stack with beta badges"]
+  },
+  {
+    "id": "partner",
+    "label": "Partner",
+    "category": "marketing",
+    "status": "approved",
+    "tone": "relationship",
+    "foreground": "#4A2A10",
+    "background": "#FFE7C2",
+    "border": "#DEA45E",
+    "usage": "Use for verified partner programs and approved co-sell pages.",
+    "do": ["Confirm partner agreement first", "Use with approved logo lockups"],
+    "dont": ["Use for informal vendor mentions", "Apply to expired relationships"]
+  },
+  {
+    "id": "deprecated",
+    "label": "Legacy",
+    "category": "system",
+    "status": "deprecated",
+    "tone": "caution",
+    "foreground": "#5C2B2B",
+    "background": "#F9DADA",
+    "border": "#D99696",
+    "usage": "Use only in internal migration views to flag legacy badge styles.",
+    "do": ["Link to replacement guidance", "Keep out of marketing pages"],
+    "dont": ["Use for new launches", "Present as an approved public treatment"]
+  }
+]
