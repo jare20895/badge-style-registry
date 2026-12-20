@@ -1,0 +1,19 @@
+{
+  "name": "badge-style-registry",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Static registry for approved marketing, compliance, and feature badge styles.",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc && vite build",
+    "test": "vitest run",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "vite": "^7.2.4",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.14"
+  }
+}
